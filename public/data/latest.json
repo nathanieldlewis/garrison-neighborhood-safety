@@ -7,19 +7,19 @@
     "longitude": -80.84027,
     "radius_feet": 1000
   },
-  "last_successful_fetch": "2026-12-16T20:19:03Z",
-  "report_date_window_end_exclusive": "2026-12-16",
+  "last_successful_fetch": "2026-12-17T17:14:08Z",
+  "report_date_window_end_exclusive": "2026-12-17",
   "query_start": "2023-01-01",
-  "citywide_latest_report_date": "2026-12-14T00:00:00Z",
+  "citywide_latest_report_date": "2026-12-15T00:00:00Z",
   "citywide_earliest_report_date": "2017-01-01T00:00:00Z",
   "source_completeness_cutoff": null,
   "source_activity_warning": false,
   "periods": {
     "30": {
-      "start": "2026-11-16",
-      "end_exclusive": "2026-12-16",
-      "comparison_start": "2025-11-16",
-      "comparison_end_exclusive": "2025-12-16",
+      "start": "2026-11-17",
+      "end_exclusive": "2026-12-17",
+      "comparison_start": "2025-11-17",
+      "comparison_end_exclusive": "2025-12-17",
       "days": 30,
       "current_available": true,
       "comparison_available": true,
@@ -61,16 +61,16 @@
       }
     },
     "90": {
-      "start": "2026-09-17",
-      "end_exclusive": "2026-12-16",
-      "comparison_start": "2025-09-17",
-      "comparison_end_exclusive": "2025-12-16",
+      "start": "2026-09-18",
+      "end_exclusive": "2026-12-17",
+      "comparison_start": "2025-09-18",
+      "comparison_end_exclusive": "2025-12-17",
       "days": 90,
       "current_available": true,
       "comparison_available": true,
       "current": {
-        "criminal": 26,
-        "all_reports": 28,
+        "criminal": 25,
+        "all_reports": 27,
         "categories": {
           "violent": 1,
           "vehicle": 1,
@@ -78,7 +78,7 @@
           "burglary": 2,
           "vandalism": 1,
           "theft_fraud": 1,
-          "other": 13
+          "other": 12
         },
         "excluded": {
           "unfounded": 0,
@@ -106,10 +106,10 @@
       }
     },
     "365": {
-      "start": "2025-12-16",
-      "end_exclusive": "2026-12-16",
-      "comparison_start": "2024-12-16",
-      "comparison_end_exclusive": "2025-12-16",
+      "start": "2025-12-17",
+      "end_exclusive": "2026-12-17",
+      "comparison_start": "2024-12-17",
+      "comparison_end_exclusive": "2025-12-17",
       "days": 365,
       "current_available": true,
       "comparison_available": true,
@@ -152,10 +152,10 @@
     },
     "ytd": {
       "start": "2026-01-01",
-      "end_exclusive": "2026-12-16",
+      "end_exclusive": "2026-12-17",
       "comparison_start": "2025-01-01",
-      "comparison_end_exclusive": "2025-12-16",
-      "days": 349,
+      "comparison_end_exclusive": "2025-12-17",
+      "days": 350,
       "current_available": true,
       "comparison_available": true,
       "current": {
@@ -3228,8 +3228,8 @@
     {
       "year": 2026,
       "start": "2026-01-01",
-      "end_exclusive": "2026-12-16",
-      "days": 349,
+      "end_exclusive": "2026-12-17",
+      "days": 350,
       "days_in_year": 365,
       "is_partial": true,
       "available": true,
@@ -3250,15 +3250,15 @@
         "unclassified": 0
       },
       "annualized": {
-        "criminal": 127.6,
+        "criminal": 127.2,
         "categories": {
           "violent": 6.3,
-          "vehicle": 17.8,
-          "drugs": 30.3,
+          "vehicle": 17.7,
+          "drugs": 30.2,
           "burglary": 4.2,
           "vandalism": 3.1,
-          "theft_fraud": 17.8,
-          "other": 48.1
+          "theft_fraud": 17.7,
+          "other": 48.0
         }
       }
     }
