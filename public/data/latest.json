@@ -7,19 +7,19 @@
     "longitude": -80.84027,
     "radius_feet": 1000
   },
-  "last_successful_fetch": "2026-12-31T18:50:57Z",
-  "report_date_window_end_exclusive": "2026-12-31",
-  "query_start": "2023-01-01",
-  "citywide_latest_report_date": "2026-12-29T00:00:00Z",
+  "last_successful_fetch": "2027-01-01T18:53:36Z",
+  "report_date_window_end_exclusive": "2027-01-01",
+  "query_start": "2024-01-01",
+  "citywide_latest_report_date": "2026-12-30T00:00:00Z",
   "citywide_earliest_report_date": "2017-01-01T00:00:00Z",
   "source_completeness_cutoff": null,
   "source_activity_warning": false,
   "periods": {
     "30": {
-      "start": "2026-12-01",
-      "end_exclusive": "2026-12-31",
-      "comparison_start": "2025-12-01",
-      "comparison_end_exclusive": "2025-12-31",
+      "start": "2026-12-02",
+      "end_exclusive": "2027-01-01",
+      "comparison_start": "2025-12-02",
+      "comparison_end_exclusive": "2026-01-01",
       "days": 30,
       "current_available": true,
       "comparison_available": true,
@@ -61,21 +61,21 @@
       }
     },
     "90": {
-      "start": "2026-10-02",
-      "end_exclusive": "2026-12-31",
-      "comparison_start": "2025-10-02",
-      "comparison_end_exclusive": "2025-12-31",
+      "start": "2026-10-03",
+      "end_exclusive": "2027-01-01",
+      "comparison_start": "2025-10-03",
+      "comparison_end_exclusive": "2026-01-01",
       "days": 90,
       "current_available": true,
       "comparison_available": true,
       "current": {
-        "criminal": 23,
-        "all_reports": 26,
+        "criminal": 22,
+        "all_reports": 25,
         "categories": {
           "violent": 1,
           "vehicle": 1,
           "drugs": 8,
-          "burglary": 1,
+          "burglary": 0,
           "vandalism": 1,
           "theft_fraud": 0,
           "other": 11
@@ -106,56 +106,11 @@
       }
     },
     "365": {
-      "start": "2025-12-31",
-      "end_exclusive": "2026-12-31",
-      "comparison_start": "2024-12-31",
-      "comparison_end_exclusive": "2025-12-31",
-      "days": 365,
-      "current_available": true,
-      "comparison_available": true,
-      "current": {
-        "criminal": 124,
-        "all_reports": 141,
-        "categories": {
-          "violent": 6,
-          "vehicle": 17,
-          "drugs": 31,
-          "burglary": 4,
-          "vandalism": 3,
-          "theft_fraud": 17,
-          "other": 46
-        },
-        "excluded": {
-          "unfounded": 2,
-          "noncriminal": 15,
-          "unclassified": 0
-        }
-      },
-      "comparison": {
-        "criminal": 121,
-        "all_reports": 137,
-        "categories": {
-          "violent": 8,
-          "vehicle": 36,
-          "drugs": 13,
-          "burglary": 3,
-          "vandalism": 11,
-          "theft_fraud": 14,
-          "other": 36
-        },
-        "excluded": {
-          "unfounded": 4,
-          "noncriminal": 10,
-          "unclassified": 2
-        }
-      }
-    },
-    "ytd": {
       "start": "2026-01-01",
-      "end_exclusive": "2026-12-31",
+      "end_exclusive": "2027-01-01",
       "comparison_start": "2025-01-01",
-      "comparison_end_exclusive": "2025-12-31",
-      "days": 364,
+      "comparison_end_exclusive": "2026-01-01",
+      "days": 365,
       "current_available": true,
       "comparison_available": true,
       "current": {
@@ -194,29 +149,54 @@
           "unclassified": 2
         }
       }
+    },
+    "ytd": {
+      "start": "2027-01-01",
+      "end_exclusive": "2027-01-01",
+      "comparison_start": "2026-01-01",
+      "comparison_end_exclusive": "2026-01-01",
+      "days": 0,
+      "current_available": false,
+      "comparison_available": false,
+      "current": {
+        "criminal": 0,
+        "all_reports": 0,
+        "categories": {
+          "violent": 0,
+          "vehicle": 0,
+          "drugs": 0,
+          "burglary": 0,
+          "vandalism": 0,
+          "theft_fraud": 0,
+          "other": 0
+        },
+        "excluded": {
+          "unfounded": 0,
+          "noncriminal": 0,
+          "unclassified": 0
+        }
+      },
+      "comparison": {
+        "criminal": 0,
+        "all_reports": 0,
+        "categories": {
+          "violent": 0,
+          "vehicle": 0,
+          "drugs": 0,
+          "burglary": 0,
+          "vandalism": 0,
+          "theft_fraud": 0,
+          "other": 0
+        },
+        "excluded": {
+          "unfounded": 0,
+          "noncriminal": 0,
+          "unclassified": 0
+        }
+      }
     }
   },
   "monthly": [
-    {
-      "month": "2025-12",
-      "available": true,
-      "criminal": 14,
-      "all_reports": 15,
-      "categories": {
-        "violent": 0,
-        "vehicle": 1,
-        "drugs": 4,
-        "burglary": 0,
-        "vandalism": 1,
-        "theft_fraud": 5,
-        "other": 3
-      },
-      "excluded": {
-        "unfounded": 0,
-        "noncriminal": 1,
-        "unclassified": 0
-      }
-    },
     {
       "month": "2026-01",
       "available": true,
@@ -436,693 +416,29 @@
         "noncriminal": 1,
         "unclassified": 0
       }
+    },
+    {
+      "month": "2026-12",
+      "available": true,
+      "criminal": 8,
+      "all_reports": 9,
+      "categories": {
+        "violent": 0,
+        "vehicle": 0,
+        "drugs": 6,
+        "burglary": 0,
+        "vandalism": 0,
+        "theft_fraud": 0,
+        "other": 2
+      },
+      "excluded": {
+        "unfounded": 0,
+        "noncriminal": 1,
+        "unclassified": 0
+      }
     }
   ],
   "daily": [
-    {
-      "date": "2023-01-05",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-01-08",
-      "counts": {
-        "other": 2
-      }
-    },
-    {
-      "date": "2023-01-14",
-      "counts": {
-        "noncriminal": 1,
-        "unfounded": 2
-      }
-    },
-    {
-      "date": "2023-01-24",
-      "counts": {
-        "other": 1
-      }
-    },
-    {
-      "date": "2023-01-29",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-01-30",
-      "counts": {
-        "unfounded": 1
-      }
-    },
-    {
-      "date": "2023-02-04",
-      "counts": {
-        "noncriminal": 1
-      }
-    },
-    {
-      "date": "2023-02-07",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-02-10",
-      "counts": {
-        "unfounded": 1
-      }
-    },
-    {
-      "date": "2023-02-11",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-02-23",
-      "counts": {
-        "violent": 1
-      }
-    },
-    {
-      "date": "2023-03-01",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-03-04",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-03-05",
-      "counts": {
-        "unfounded": 1
-      }
-    },
-    {
-      "date": "2023-03-10",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-03-11",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-03-12",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-03-13",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-03-18",
-      "counts": {
-        "noncriminal": 1,
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-03-21",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-03-23",
-      "counts": {
-        "other": 1
-      }
-    },
-    {
-      "date": "2023-03-24",
-      "counts": {
-        "other": 1,
-        "vehicle": 1,
-        "violent": 1
-      }
-    },
-    {
-      "date": "2023-03-25",
-      "counts": {
-        "vandalism": 1
-      }
-    },
-    {
-      "date": "2023-03-27",
-      "counts": {
-        "other": 1
-      }
-    },
-    {
-      "date": "2023-03-28",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-03-29",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-04-01",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-04-02",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-04-06",
-      "counts": {
-        "drugs": 1
-      }
-    },
-    {
-      "date": "2023-04-07",
-      "counts": {
-        "other": 1,
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-04-10",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-04-11",
-      "counts": {
-        "noncriminal": 1,
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-04-13",
-      "counts": {
-        "noncriminal": 1
-      }
-    },
-    {
-      "date": "2023-04-16",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-04-18",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-04-21",
-      "counts": {
-        "other": 1
-      }
-    },
-    {
-      "date": "2023-04-22",
-      "counts": {
-        "vandalism": 1
-      }
-    },
-    {
-      "date": "2023-04-24",
-      "counts": {
-        "drugs": 1
-      }
-    },
-    {
-      "date": "2023-04-26",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-04-30",
-      "counts": {
-        "other": 1,
-        "vehicle": 2
-      }
-    },
-    {
-      "date": "2023-05-01",
-      "counts": {
-        "noncriminal": 1
-      }
-    },
-    {
-      "date": "2023-05-02",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-05-03",
-      "counts": {
-        "noncriminal": 1
-      }
-    },
-    {
-      "date": "2023-05-04",
-      "counts": {
-        "vehicle": 2
-      }
-    },
-    {
-      "date": "2023-05-09",
-      "counts": {
-        "other": 1
-      }
-    },
-    {
-      "date": "2023-05-11",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-05-14",
-      "counts": {
-        "other": 1
-      }
-    },
-    {
-      "date": "2023-05-15",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-05-17",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-05-19",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-05-20",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-05-21",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-05-22",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-06-01",
-      "counts": {
-        "noncriminal": 1
-      }
-    },
-    {
-      "date": "2023-06-03",
-      "counts": {
-        "noncriminal": 1
-      }
-    },
-    {
-      "date": "2023-06-13",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-06-18",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-06-20",
-      "counts": {
-        "drugs": 1
-      }
-    },
-    {
-      "date": "2023-06-22",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-06-26",
-      "counts": {
-        "noncriminal": 1
-      }
-    },
-    {
-      "date": "2023-06-27",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-07-02",
-      "counts": {
-        "other": 1
-      }
-    },
-    {
-      "date": "2023-07-05",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-07-06",
-      "counts": {
-        "burglary": 1
-      }
-    },
-    {
-      "date": "2023-07-07",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-07-09",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-07-12",
-      "counts": {
-        "other": 1
-      }
-    },
-    {
-      "date": "2023-07-15",
-      "counts": {
-        "burglary": 1
-      }
-    },
-    {
-      "date": "2023-07-16",
-      "counts": {
-        "other": 1,
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-07-17",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-07-20",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-07-21",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-07-26",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-08-05",
-      "counts": {
-        "noncriminal": 1
-      }
-    },
-    {
-      "date": "2023-08-08",
-      "counts": {
-        "other": 1
-      }
-    },
-    {
-      "date": "2023-08-17",
-      "counts": {
-        "vandalism": 1
-      }
-    },
-    {
-      "date": "2023-08-18",
-      "counts": {
-        "other": 1
-      }
-    },
-    {
-      "date": "2023-08-26",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-08-29",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-09-01",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-09-02",
-      "counts": {
-        "other": 1,
-        "violent": 1
-      }
-    },
-    {
-      "date": "2023-09-12",
-      "counts": {
-        "theft_fraud": 1,
-        "violent": 1
-      }
-    },
-    {
-      "date": "2023-09-15",
-      "counts": {
-        "other": 1
-      }
-    },
-    {
-      "date": "2023-09-17",
-      "counts": {
-        "burglary": 1,
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-09-18",
-      "counts": {
-        "other": 1
-      }
-    },
-    {
-      "date": "2023-09-20",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-09-23",
-      "counts": {
-        "vehicle": 6
-      }
-    },
-    {
-      "date": "2023-09-25",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-09-26",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-09-27",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-10-01",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-10-13",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-10-14",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-10-17",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-10-22",
-      "counts": {
-        "other": 1
-      }
-    },
-    {
-      "date": "2023-10-23",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-10-24",
-      "counts": {
-        "violent": 1
-      }
-    },
-    {
-      "date": "2023-10-30",
-      "counts": {
-        "other": 1,
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-11-02",
-      "counts": {
-        "drugs": 1
-      }
-    },
-    {
-      "date": "2023-11-11",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-11-12",
-      "counts": {
-        "theft_fraud": 1
-      }
-    },
-    {
-      "date": "2023-11-23",
-      "counts": {
-        "vehicle": 1
-      }
-    },
-    {
-      "date": "2023-11-25",
-      "counts": {
-        "other": 1
-      }
-    },
-    {
-      "date": "2023-11-30",
-      "counts": {
-        "other": 1
-      }
-    },
-    {
-      "date": "2023-12-04",
-      "counts": {
-        "vandalism": 1
-      }
-    },
-    {
-      "date": "2023-12-09",
-      "counts": {
-        "other": 2
-      }
-    },
-    {
-      "date": "2023-12-17",
-      "counts": {
-        "other": 1
-      }
-    },
-    {
-      "date": "2023-12-21",
-      "counts": {
-        "violent": 1
-      }
-    },
-    {
-      "date": "2023-12-22",
-      "counts": {
-        "violent": 1
-      }
-    },
-    {
-      "date": "2023-12-25",
-      "counts": {
-        "violent": 1
-      }
-    },
-    {
-      "date": "2023-12-27",
-      "counts": {
-        "burglary": 1
-      }
-    },
-    {
-      "date": "2023-12-28",
-      "counts": {
-        "burglary": 1
-      }
-    },
     {
       "date": "2024-01-01",
       "counts": {
@@ -3154,32 +2470,6 @@
   ],
   "annual": [
     {
-      "year": 2023,
-      "start": "2023-01-01",
-      "end_exclusive": "2024-01-01",
-      "days": 365,
-      "days_in_year": 365,
-      "is_partial": false,
-      "available": true,
-      "criminal": 118,
-      "all_reports": 134,
-      "categories": {
-        "violent": 8,
-        "vehicle": 42,
-        "drugs": 4,
-        "burglary": 5,
-        "vandalism": 4,
-        "theft_fraud": 29,
-        "other": 26
-      },
-      "excluded": {
-        "unfounded": 5,
-        "noncriminal": 11,
-        "unclassified": 0
-      },
-      "annualized": null
-    },
-    {
       "year": 2024,
       "start": "2024-01-01",
       "end_exclusive": "2025-01-01",
@@ -3234,10 +2524,10 @@
     {
       "year": 2026,
       "start": "2026-01-01",
-      "end_exclusive": "2026-12-31",
-      "days": 364,
+      "end_exclusive": "2027-01-01",
+      "days": 365,
       "days_in_year": 365,
-      "is_partial": true,
+      "is_partial": false,
       "available": true,
       "criminal": 124,
       "all_reports": 141,
@@ -3255,25 +2545,40 @@
         "noncriminal": 15,
         "unclassified": 0
       },
-      "annualized": {
-        "criminal": 124.3,
-        "categories": {
-          "violent": 6.0,
-          "vehicle": 17.0,
-          "drugs": 31.1,
-          "burglary": 4.0,
-          "vandalism": 3.0,
-          "theft_fraud": 17.0,
-          "other": 46.1
-        }
-      }
+      "annualized": null
+    },
+    {
+      "year": 2027,
+      "start": "2027-01-01",
+      "end_exclusive": "2027-01-01",
+      "days": 0,
+      "days_in_year": 365,
+      "is_partial": true,
+      "available": false,
+      "criminal": 0,
+      "all_reports": 0,
+      "categories": {
+        "violent": 0,
+        "vehicle": 0,
+        "drugs": 0,
+        "burglary": 0,
+        "vandalism": 0,
+        "theft_fraud": 0,
+        "other": 0
+      },
+      "excluded": {
+        "unfounded": 0,
+        "noncriminal": 0,
+        "unclassified": 0
+      },
+      "annualized": null
     }
   ],
   "quality": {
-    "rows_received": 542,
-    "unique_reports": 542,
+    "rows_received": 408,
+    "unique_reports": 408,
     "exact_duplicates_removed": 0,
-    "aggregate_sha256": "48c8dbdd6695fa04ef9af68311748689a6806d00d973e025da173e9c02c4cc21",
+    "aggregate_sha256": "308bafe22951591f70dad6671f11ba11e5589e453690457fcc8b51a95735b636",
     "history_change_override": false
   },
   "source": {
